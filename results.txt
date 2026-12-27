@@ -1,0 +1,3 @@
+Test fields: 400
+Baseline: accepts 100%, accuracy 80.75%, silent errors 77
+PatramGuard: accepts 71.25%, accuracy 96.14%, silent errors 11, threshold 0.575
