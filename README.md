@@ -132,8 +132,8 @@ The baseline accepts everything Patram says in its first reading.
 
 | Method | Fields accepted | Accuracy of accepted fields | Silent errors |
 | --- | --- | --- | --- |
-| Baseline | 100% | TODO | TODO |
-| PatramGuard | TODO | TODO | TODO |
+| Baseline | 100% | 80.75% | 77 |
+| PatramGuard | 71.25% | 96.14% | 11 |
 
 ## How to run
 
