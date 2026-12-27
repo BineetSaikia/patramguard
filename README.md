@@ -135,6 +135,8 @@ The baseline accepts everything Patram says in its first reading.
 | Baseline | 100% | 80.75% | 77 |
 | PatramGuard | 71.25% | 96.14% | 11 |
 
+Rules alone left 27 silent errors; adding the trust score left 11. Missed errors in the examples checked were dates, a seller name and invoice numbers, which have no arithmetic check.
+
 ## How to run
 
 You need access to the gated model [bharatgenai/Patram1.5-7B](https://huggingface.co/bharatgenai/Patram1.5-7B) and a GPU setup that can hold it. This project was developed in a Kaggle notebook with two T4 GPUs, using `float16`.
