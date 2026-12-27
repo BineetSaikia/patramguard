@@ -1,0 +1,402 @@
+{
+ "000.png": {
+  "seller": "Dora Infotech",
+  "gstin": "",
+  "invoice_no": "INV-40317",
+  "date": "23/05/2026",
+  "taxable": "85318.31",
+  "cgst": "7678.65",
+  "sgst": "7678.65",
+  "total": "100675.61"
+ },
+ "001.png": {
+  "seller": "Bora & Sons",
+  "gstin": "",
+  "invoice_no": "INV-232821",
+  "date": "23/10/2026",
+  "taxable": "5508.12",
+  "cgst": "495.73",
+  "sgst": "495.73",
+  "total": "6499.58"
+ },
+ "002.png": {
+  "seller": "Pau Enterprises",
+  "gstin": "",
+  "invoice_no": "INV-747702",
+  "date": "29/07/2026",
+  "taxable": "10777.74",
+  "cgst": "970.00",
+  "sgst": "970.00",
+  "total": "12717.74"
+ },
+ "003.png": {
+  "seller": "Barad Steels Pvt. Ltd.",
+  "gstin": "21MYJGE3999C1ZQ",
+  "invoice_no": "INV-603326",
+  "date": "06/06/2026",
+  "taxable": "38597.79",
+  "cgst": "3473.80",
+  "sgst": "3473.80",
+  "total": "45545.39"
+ },
+ "004.png": {
+  "seller": "Khosla Industries",
+  "gstin": "05DKTDM0642V1ZW",
+  "invoice_no": "INV-82390",
+  "date": "02/02/2026",
+  "taxable": "54884.52",
+  "cgst": "4939.61",
+  "sgst": "4939.61",
+  "total": "64763.74"
+ },
+ "005.png": {
+  "seller": "Bhargava Logistics Pvt. Ltd.",
+  "gstin": "30BCHSB5072U1Z6",
+  "invoice_no": "INV-607020",
+  "date": "08/12/2026",
+  "taxable": "53574.41",
+  "cgst": "4821.70",
+  "sgst": "4821.70",
+  "total": "63217.81"
+ },
+ "006.png": {
+  "seller": "Ranganathan & Sons",
+  "gstin": "30JPMFH4056M1Z5",
+  "invoice_no": "INV-410940",
+  "date": "18/01/2026",
+  "taxable": "31361.07",
+  "cgst": "2822.50",
+  "sgst": "2822.50",
+  "total": "37006.07"
+ },
+ "007.png": {
+  "seller": "Batra Chemicals",
+  "gstin": "",
+  "invoice_no": "INV-159252",
+  "date": "20/07/2026",
+  "taxable": "25149.95",
+  "cgst": "2263.50",
+  "sgst": "2263.50",
+  "total": "29676.95"
+ },
+ "008.png": {
+  "seller": "Mann Traders",
+  "gstin": "19AKJOY8445T1ZO",
+  "invoice_no": "INV-687782",
+  "date": "31/05/2026",
+  "taxable": "16574.39",
+  "cgst": "1491.70",
+  "sgst": "1491.70",
+  "total": "19557.79"
+ },
+ "009.png": {
+  "seller": "Morar Enterprises Pvt. Ltd.",
+  "gstin": "26BBFEI0861D1ZP",
+  "invoice_no": "INV-1244",
+  "date": "07/02/2026",
+  "taxable": "9497.63",
+  "cgst": "854.79",
+  "sgst": "854.79",
+  "total": "11207.21"
+ },
+ "010.png": {
+  "seller": "Pradhan Steels",
+  "gstin": "25DGJJD7996O1ZS",
+  "invoice_no": "INV-504730",
+  "date": "05/02/2026",
+  "taxable": "78715.05",
+  "cgst": "7084.35",
+  "sgst": "7084.35",
+  "total": "92883.75"
+ },
+ "011.png": {
+  "seller": "Bhasin Industries",
+  "gstin": "17MRNFY5926E1ZG",
+  "invoice_no": "INV-724588",
+  "date": "11/08/2026",
+  "taxable": "30968.70",
+  "cgst": "2787.18",
+  "sgst": "2787.18",
+  "total": "36543.06"
+ },
+ "012.png": {
+  "seller": "Wali Exports Limited",
+  "gstin": "17NXJFO8236K1Z3",
+  "invoice_no": "INV-668357",
+  "date": "07/10/2026",
+  "taxable": "62718.47",
+  "cgst": "5644.66",
+  "sgst": "5644.66",
+  "total": "74007.79"
+ },
+ "013.png": {
+  "seller": "Setty Foods Ltd.",
+  "gstin": "15FMTZU7737I1ZG",
+  "invoice_no": "INV-204051",
+  "date": "18/04/2026",
+  "taxable": "66640.60",
+  "cgst": "5997.65",
+  "sgst": "5997.65",
+  "total": "78635.90"
+ },
+ "014.png": {
+  "seller": "Kohli Textiles Pvt. Ltd.",
+  "gstin": "24CCMIM9998A1ZG",
+  "invoice_no": "INV-503764",
+  "date": "26/07/2026",
+  "taxable": "88925.82",
+  "cgst": "8003.32",
+  "sgst": "8003.32",
+  "total": "104932.46"
+ },
+ "015.png": {
+  "seller": "Oza Exports LLP",
+  "gstin": "25UTMEU5447C1ZI",
+  "invoice_no": "INV-840724",
+  "date": "14/04/2026",
+  "taxable": "10967.35",
+  "cgst": "987.06",
+  "sgst": "987.06",
+  "total": "12941.47"
+ },
+ "016.png": {
+  "seller": "Dalal Industries",
+  "gstin": "11ZAPMR9762P1Z7",
+  "invoice_no": "INV-690195",
+  "date": "04/07/2026",
+  "taxable": "65286.92",
+  "cgst": "5875.82",
+  "sgst": "5875.82",
+  "total": "77038.56"
+ },
+ "017.png": {
+  "seller": "Oommen Textiles",
+  "gstin": "34TDZFW0458I1ZU",
+  "invoice_no": "INV-224115",
+  "date": "24/02/2026",
+  "taxable": "58540.79",
+  "cgst": "5268.67",
+  "sgst": "5268.67",
+  "total": "69078.13"
+ },
+ "018.png": {
+  "seller": "Sama Exports Pvt. Ltd.",
+  "gstin": "04XJLPX6891Q1ZB",
+  "invoice_no": "INV-138115",
+  "date": "13/12/2026",
+  "taxable": "75110.71",
+  "cgst": "6759.96",
+  "sgst": "6759.96",
+  "total": "88630.63"
+ },
+ "019.png": {
+  "seller": "Murthy Industries",
+  "gstin": "01UDDQD1011K1ZX",
+  "invoice_no": "INV-716476",
+  "date": "03/05/2026",
+  "taxable": "69930.25",
+  "cgst": "6293.72",
+  "sgst": "6293.72",
+  "total": "82517.69"
+ },
+ "020.png": {
+  "seller": "Taneja Constructions",
+  "gstin": "13HUNOT1038O1Z1",
+  "invoice_no": "INV-342430",
+  "date": "28/07/2026",
+  "taxable": "5302.67",
+  "cgst": "477.24",
+  "sgst": "477.24",
+  "total": "6257.15"
+ },
+ "021.png": {
+  "seller": "Biswas Foods Pvt. Ltd.",
+  "gstin": "31NGNWY9167G1Z0",
+  "invoice_no": "INV-881803",
+  "date": "07/12/2026",
+  "taxable": "45832.42",
+  "cgst": "4124.92",
+  "sgst": "4124.92",
+  "total": "54082.26"
+ },
+ "022.png": {
+  "seller": "Bhattacharyya Exports",
+  "gstin": "28BRUXE5999E1ZJ",
+  "invoice_no": "INV-266402",
+  "date": "22/01/2026",
+  "taxable": "60469.76",
+  "cgst": "5442.28",
+  "sgst": "5442.28",
+  "total": "71354.32"
+ },
+ "023.png": {
+  "seller": "Sehgal Motors Private Limited",
+  "gstin": "32ERFSZ6616K1Z2",
+  "invoice_no": "INV-442740",
+  "date": "15/09/2026",
+  "taxable": "35963.47",
+  "cgst": "3236.71",
+  "sgst": "3236.71",
+  "total": "42436.89"
+ },
+ "024.png": {
+  "seller": "Bajaj Constructions",
+  "gstin": "02JNHYC3744D1ZX",
+  "invoice_no": "INV-89144",
+  "date": "05/12/2026",
+  "taxable": "41388.64",
+  "cgst": "3724.98",
+  "sgst": "3724.98",
+  "total": "48838.60"
+ },
+ "025.png": {
+  "seller": "Ganguly Constructions",
+  "gstin": "17KNNMI4572B1ZX",
+  "invoice_no": "INV-839428",
+  "date": "08/08/2026",
+  "taxable": "73816.00",
+  "cgst": "6643.44",
+  "sgst": "6643.44",
+  "total": "87102.88"
+ },
+ "026.png": {
+  "seller": "Bhargava Exports Private Limited",
+  "gstin": "06UCWBW7434A1ZG",
+  "invoice_no": "INV-356626",
+  "date": "04/10/2026",
+  "taxable": "84463.80",
+  "cgst": "7601.74",
+  "sgst": "7601.74",
+  "total": "99667.28"
+ },
+ "027.png": {
+  "seller": "Kota Traders",
+  "gstin": "16YZGEY4997Q1ZX",
+  "invoice_no": "INV-797391",
+  "date": "24/05/2026",
+  "taxable": "47516.97",
+  "cgst": "4276.53",
+  "sgst": "4276.53",
+  "total": "56070.03"
+ },
+ "028.png": {
+  "seller": "Buch Exports Pvt. Ltd.",
+  "gstin": "03ATOEM7324D1ZG",
+  "invoice_no": "INV-691298",
+  "date": "11/06/2026",
+  "taxable": "89506.01",
+  "cgst": "8055.54",
+  "sgst": "8055.54",
+  "total": "105617.09"
+ },
+ "029.png": {
+  "seller": "Devan Pharmaceuticals Limited",
+  "gstin": "20RZIVS2289M1Z3",
+  "invoice_no": "INV-365434",
+  "date": "08/11/2026",
+  "taxable": "87334.05",
+  "cgst": "7860.06",
+  "sgst": "7860.06",
+  "total": "103054.17"
+ },
+ "030.png": {
+  "seller": "Sagar Pharmaceuticals Ltd.",
+  "gstin": "17LBRJN4619T1ZL",
+  "invoice_no": "INV-254978",
+  "date": "03/09/2026",
+  "taxable": "56365.26",
+  "cgst": "5072.87",
+  "sgst": "5072.87",
+  "total": "66511.00"
+ },
+ "031.png": {
+  "seller": "Kashyap Agencies",
+  "gstin": "24ZZOGZ5071G1ZO",
+  "invoice_no": "INV-374905",
+  "date": "24/02/2026",
+  "taxable": "525.32",
+  "cgst": "47.28",
+  "sgst": "47.28",
+  "total": "619.88"
+ },
+ "032.png": {
+  "seller": "Dora Textiles Private Limited",
+  "gstin": "",
+  "invoice_no": "INV-414116",
+  "date": "26/08/2026",
+  "taxable": "25247.81",
+  "cgst": "2272.30",
+  "sgst": "2272.30",
+  "total": "29792.41"
+ },
+ "033.png": {
+  "seller": "Sundaram Pvt. Ltd.",
+  "gstin": "10RSWKI8096E1Z8",
+  "invoice_no": "INV-298980",
+  "date": "05/04/2026",
+  "taxable": "76821.63",
+  "cgst": "6913.95",
+  "sgst": "6913.95",
+  "total": "90649.53"
+ },
+ "034.png": {
+  "seller": "Dhingra Limited",
+  "gstin": "28TVDNN0263V1ZF",
+  "invoice_no": "INV-613432",
+  "date": "12/07/2026",
+  "taxable": "80296.42",
+  "cgst": "7226.68",
+  "sgst": "7226.68",
+  "total": "94749.78"
+ },
+ "035.png": {
+  "seller": "Dass Infotech",
+  "gstin": "24YJLBA8707V1ZN",
+  "invoice_no": "INV-257439",
+  "date": "06/09/2026",
+  "taxable": "12151.77",
+  "cgst": "1093.66",
+  "sgst": "1093.66",
+  "total": "14339.09"
+ },
+ "036.png": {
+  "seller": "Shan & Sons",
+  "gstin": "35CNTMV4350H1ZK",
+  "invoice_no": "INV-765763",
+  "date": "20/11/2026",
+  "taxable": "83938.92",
+  "cgst": "7554.50",
+  "sgst": "7554.50",
+  "total": "99047.92"
+ },
+ "037.png": {
+  "seller": "Rao Agencies Limited",
+  "gstin": "19TQQCD4160U1Z6",
+  "invoice_no": "INV-780319",
+  "date": "22/05/2026",
+  "taxable": "7091.24",
+  "cgst": "638.21",
+  "sgst": "638.21",
+  "total": "8367.66"
+ },
+ "038.png": {
+  "seller": "Rattan Exports",
+  "gstin": "07RRHNM7640Y1Z9",
+  "invoice_no": "INV-125259",
+  "date": "23/01/2026",
+  "taxable": "43824.66",
+  "cgst": "3944.22",
+  "sgst": "3944.22",
+  "total": "51713.10"
+ },
+ "039.png": {
+  "seller": "Joshi Industries",
+  "gstin": "",
+  "invoice_no": "INV-610717",
+  "date": "08/06/2026",
+  "taxable": "1771.90",
+  "cgst": "159.47",
+  "sgst": "159.47",
+  "total": "2090.84"
+ }
+}
