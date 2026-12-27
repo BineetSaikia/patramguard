@@ -24,27 +24,50 @@ Fields read: seller, GSTIN, invoice number, date, taxable amount, CGST, SGST and
 
 ## Architecture
 
-```mermaid
-flowchart TD
-    A[Invoice image] --> B[Patram: all fields as JSON]
-    A --> C[Patram: one question per field]
-    A --> D[Patram: all fields on a slightly rotated copy]
-    A --> E[Patram: transcribe the whole page]
-    A --> F[Sharpness measurement]
-    B --> G[Signals for each field]
-    C --> G
-    D --> G
-    F --> G
-    B --> H[Format, GSTIN and tax checks]
-    H --> G
-    E --> I[Hidden instruction check]
-    G --> J[Logistic regression: trust score]
-    J --> K{Decision}
-    H --> K
-    I --> K
-    K --> L[Accept]
-    K --> M[Review]
-    K --> N[Abstain]
+```text
+                        +------------------+
+                        |  Invoice image   |
+                        +---------+--------+
+                                  |
+          +-----------------------+-----------------------+
+          |                                               |
+          v                                               v
++---------------------------+                  +---------------------+
+|  Patram 1.5 reads:        |                  |  Image sharpness    |
+|  1. all fields as JSON    |                  |  measurement        |
+|  2. one field at a time   |                  +----------+----------+
+|  3. a slightly tilted copy|                             |
+|  4. the full page text    |                             |
++-------------+-------------+                             |
+              |                                           |
+              v                                           |
++---------------------------+                             |
+|  Checks:                  |                             |
+|  - do the readings agree? |                             |
+|  - format and GSTIN       |                             |
+|  - tax arithmetic         |                             |
+|  - hidden instructions    |                             |
++-------------+-------------+                             |
+              |                                           |
+              +---------------------+---------------------+
+                                    |
+                                    v
+                     +------------------------------+
+                     |  Trust score                 |
+                     |  (logistic regression)       |
+                     +--------------+---------------+
+                                    |
+                                    v
+                     +------------------------------+
+                     |  Decision rules              |
+                     +--------------+---------------+
+                                    |
+              +---------------------+---------------------+
+              |                     |                     |
+              v                     v                     v
+         +--------+            +--------+            +---------+
+         | ACCEPT |            | REVIEW |            | ABSTAIN |
+         +--------+            +--------+            +---------+
 ```
 
 Patram does all the document reading. The other parts only judge its answers.
