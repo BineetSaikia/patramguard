@@ -1,0 +1,9 @@
+torch
+transformers==4.57.6
+accelerate
+pillow
+opencv-python-headless
+numpy
+scikit-learn
+faker
+joblib
