@@ -1,4 +1,4 @@
-# PatramGuard: knowing when not to trust a document AI
+# PatramGuard: knowing when not to trust a document read by AI
 
 Built for the **Patram Innovision Hackathon** by BharatGen, **Track 3: Zero silent errors**.
 
